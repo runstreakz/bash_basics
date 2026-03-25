@@ -1,4 +1,0 @@
-+ cp jasfda.txt backup/
-cp: cannot stat 'jasfda.txt': No such file or directory
-+ echo 'Error copying file'
-+ exit 1
